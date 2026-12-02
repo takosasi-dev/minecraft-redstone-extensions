@@ -1,6 +1,6 @@
-<img src="RedstoneExtBP/pack_icon.png" width="96" alt="アイコン">
-
 # Minecraft 統合版(Redstone Extensions)
+
+![Redstone Extensions。石の板の上を赤く光る信号線が走り、左の発信の棒から紫の部品の箱を通って、右の点いたランプの箱へつながっている](docs/hero.png)
 
 Minecraft 統合版(Bedrock Edition)のレッドストーン回路を広げるアドオン。
 ワイヤレス送受信・床/壁/天井に貼れるワイヤー・論理回路・記憶素子・算術回路・センサー・調光ランプなど、
@@ -9,7 +9,7 @@ Minecraft 統合版(Bedrock Edition)のレッドストーン回路を広げる�
 Mojang Studios / Microsoft とは関係のない、非公式のアドオンです。
 
 - 名前空間 `wr:` / ビヘイビアパック `RedstoneExtBP` / リソースパック `RedstoneExtRP`
-- 版 v1.31.3
+- 版 v1.31.4
 
 ---
 

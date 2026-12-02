@@ -257,7 +257,7 @@ function dumpWires(player, arg) {
  * ここで出るのは **BP のスクリプトに焼き込んだ定数** なので、
  * パックの表示名ではなく「本当に動いているコード」の版が分かる。
  */
-const SCRIPT_VERSION = "1.31.3";
+const SCRIPT_VERSION = "1.31.4";
 
 function dumpVersion(player) {
   if (!player) return;

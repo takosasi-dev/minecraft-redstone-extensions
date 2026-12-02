@@ -2,8 +2,8 @@
 """
 レッドストーン拡張アドオン — テクスチャ生成スクリプト
 
-外部素材を一切使わずに、16x16 のブロック／アイテムテクスチャと pack_icon を
-プログラム的に生成する。バニラのテクスチャは一切コピーしていない。
+外部素材を一切使わずに、16x16 のブロック／アイテムテクスチャをプログラム的に生成し、
+pack_icon は tools/art/pack_icon.png(Blender で描いた立体の絵)を写す。バニラのテクスチャは一切コピーしていない。
 
 使い方:
     python tools/generate_textures.py
@@ -1102,17 +1102,8 @@ def wrench():
 
 
 def pack_icon():
-    n = 128
-    img = Image.new("RGBA", (n, n), (38, 38, 42, 255))
-    d = ImageDraw.Draw(img)
-    d.rectangle([0, 0, n - 1, n - 1], outline=(20, 20, 22, 255), width=4)
-    # レッドストーン回路っぽい線
-    d.line([16, 64, 112, 64], fill=RED_ON, width=6)
-    d.line([64, 16, 64, 112], fill=RED_ON, width=6)
-    d.ellipse([48, 48, 80, 80], fill=AMETHYST, outline=AMETHYST_D, width=3)
-    for (x, y) in ((16, 64), (112, 64), (64, 16), (64, 112)):
-        d.ellipse([x - 9, y - 9, x + 9, y + 9], fill=RED_OFF, outline=IRON, width=2)
-    return img
+    """pack_icon は Blender で描いた立体の絵(tools/art/pack_icon.png、128x128)をそのまま使う。"""
+    return Image.open(os.path.join(ROOT, "tools", "art", "pack_icon.png"))
 
 
 # ---- 出力 -------------------------------------------------------------------
